@@ -1,0 +1,15 @@
+# Nur die App und ihre Dokumentation gehören in dieses Repository.
+*
+!/.gitignore
+!/README.md
+!/repository.yaml
+!/hp_scan_server/
+!/hp_scan_server/.dockerignore
+!/hp_scan_server/CHANGELOG.md
+!/hp_scan_server/DOCS.md
+!/hp_scan_server/config.yaml
+!/hp_scan_server/Dockerfile
+!/hp_scan_server/start.cjs
+!/hp_scan_server/translations/
+!/hp_scan_server/translations/de.yaml
+!/hp_scan_server/translations/en.yaml
