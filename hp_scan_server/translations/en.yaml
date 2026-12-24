@@ -1,0 +1,7 @@
+configuration:
+  scanner_device_id:
+    name: HPAIO device ID
+    description: >-
+      Copy the full HP network scanner ID from the previous configuration
+      or the device list returned by scanimage -L. Use the same ID in every
+      client app. Do not enter credentials.

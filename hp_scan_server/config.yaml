@@ -1,6 +1,6 @@
 name: HP Scanserver
 slug: hp_scan_server
-version: "1.0.2"
+version: "1.0.3"
 description: Interner Scanserver für HP-Netzwerkscanner mit HPAIO und scanservjs.
 url: https://github.com/niki11euro/home-assistant-hp-scanserver-app
 arch:

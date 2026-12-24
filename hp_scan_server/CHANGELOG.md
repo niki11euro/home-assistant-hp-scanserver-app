@@ -1,3 +1,8 @@
+## 1.0.3
+
+- Die Gerätekennung hat in den Einstellungen einen deutschen und einen englischen Hilfetext.
+- Die vorhandene Kennung, das Scanverfahren und die Schnittstelle bleiben unverändert.
+
 ## 1.0.2
 
 - Erste Ausgabe für den Home-Assistant-App-Store mit lokalem Build für ARM64 und AMD64.

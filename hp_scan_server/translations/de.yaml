@@ -1,0 +1,7 @@
+configuration:
+  scanner_device_id:
+    name: HPAIO-Gerätekennung
+    description: >-
+      Vollständige Kennung des HP-Netzwerkscanners aus der bisherigen Konfiguration
+      oder aus der Geräteausgabe von scanimage -L übernehmen. Die Kennung muss
+      in allen aufrufenden Apps übereinstimmen. Keine Zugangsdaten eintragen.
